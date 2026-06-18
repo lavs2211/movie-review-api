@@ -1,0 +1,19 @@
+# Maven build output
+target/
+
+# Log files
+*.log
+
+# IDE settings
+.idea/
+.vscode/
+*.iml
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Maven wrapper files (only the jar is checked in, properties and wrapper jar is fine, but the jar is usually ignored unless forced)
+!.mvn/wrapper/maven-wrapper.jar
